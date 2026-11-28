@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specialization__c</fullName>
+    <label>Specialization</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Cardiology, Orthopaedics, Neurology, Paediatrics, General Medicine, Gynaecology</fullName>
+                <default>false</default>
+                <label>Cardiology, Orthopaedics, Neurology, Paediatrics, General Medicine, Gynaecology</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
