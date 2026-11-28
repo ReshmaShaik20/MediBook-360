@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>Notes_KA_to_Medical_Director</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Notes KA to Medical Director</label>
+        <sharedTo>
+            <role>Medical_Director_KA</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>Hospital_State__c</field>
+            <operation>equals</operation>
+            <value>Karnataka</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Notes_MH_to_Medical_Director</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Notes MH to Medical Director</label>
+        <sharedTo>
+            <role>Medical_Director_MH</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>Hospital_State__c</field>
+            <operation>equals</operation>
+            <value>Maharashtra</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Notes_WB_to_Medical_Director</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Notes WB to Medical Director</label>
+        <sharedTo>
+            <role>Medical_Director_WB</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>Hospital_State__c</field>
+            <operation>equals</operation>
+            <value>West Bengal</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Notes_to_Medical_Board</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Notes to Medical Board</label>
+        <sharedTo>
+            <group>Medical_Board</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Hospital_State__c</field>
+            <operation>equals</operation>
+            <value>Karnataka,Maharashtra,West Bengal</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>
