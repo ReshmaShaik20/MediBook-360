@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Waiver_Percent</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(Waiver_Percent__c &lt; 0, Waiver_Percent__c &gt; 1)</errorConditionFormula>
+    <errorMessage>Waiver must be between 0% and 100%.</errorMessage>
+</ValidationRule>
