@@ -11,9 +11,34 @@
         <valueSetDefinition>
             <sorted>false</sorted>
             <value>
-                <fullName>Cardiology, Orthopaedics, Neurology, Paediatrics, General Medicine, Gynaecology</fullName>
+                <fullName>Cardiology</fullName>
                 <default>false</default>
-                <label>Cardiology, Orthopaedics, Neurology, Paediatrics, General Medicine, Gynaecology</label>
+                <label>Cardiology</label>
+            </value>
+            <value>
+                <fullName>Orthopaedics</fullName>
+                <default>false</default>
+                <label>Orthopaedics</label>
+            </value>
+            <value>
+                <fullName>Neurology</fullName>
+                <default>false</default>
+                <label>Neurology</label>
+            </value>
+            <value>
+                <fullName>Paediatrics</fullName>
+                <default>false</default>
+                <label>Paediatrics</label>
+            </value>
+            <value>
+                <fullName>General Medicine</fullName>
+                <default>false</default>
+                <label>General Medicine</label>
+            </value>
+            <value>
+                <fullName>Gynaecology</fullName>
+                <default>false</default>
+                <label>Gynaecology</label>
             </value>
         </valueSetDefinition>
     </valueSet>
