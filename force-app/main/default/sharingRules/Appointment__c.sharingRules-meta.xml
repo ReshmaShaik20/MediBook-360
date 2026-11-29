@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>Lab_Order_Appointments_to_Lab_Technicians</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Lab Order Appointments to Lab Technicians</label>
+        <sharedTo>
+            <role>Lab_Technician_KA</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>Has_Lab_Orders__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>
