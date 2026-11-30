@@ -1,0 +1,42 @@
+<template>
+    <lightning-card title="Available Slots" icon-name="standard:event">
+        <lightning-button
+            slot="actions"
+            label="Refresh"
+            onclick={handleRefresh}
+        ></lightning-button>
+        <div class="slds-p-horizontal_medium">
+            <lightning-input
+                type="date"
+                label="Date"
+                value={selectedDate}
+                onchange={handleDateChange}
+            ></lightning-input>
+
+            <template lwc:if={loading}>
+                <lightning-spinner alternative-text="Loading" size="small"></lightning-spinner>
+            </template>
+
+            <template lwc:if={error}>
+                <p class="slds-text-color_error slds-m-top_small">{error}</p>
+            </template>
+
+            <template lwc:if={hasSlots}>
+                <div class="slds-m-top_small">
+                    <template for:each={slots} for:item="slot">
+                        <lightning-button
+                            key={slot.key}
+                            class="slds-m-right_x-small slds-m-bottom_x-small"
+                            label={slot.label}
+                            variant={slot.variant}
+                            disabled={slot.disabled}
+                        ></lightning-button>
+                    </template>
+                </div>
+            </template>
+            <template lwc:else>
+                <p class="slds-m-top_small">No slots for this date.</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>
