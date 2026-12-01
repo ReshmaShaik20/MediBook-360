@@ -38,6 +38,10 @@
                 <behavior>Readonly</behavior>
                 <field>Lab_Order_Count__c</field>
             </layoutItems>
+            <layoutItems>
+                <behavior>Edit</behavior>
+                <field>Has_Lab_Orders__c</field>
+            </layoutItems>
         </layoutColumns>
         <layoutColumns>
             <layoutItems>
