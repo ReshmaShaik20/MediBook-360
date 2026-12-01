@@ -206,7 +206,7 @@
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
-        <editable>true</editable>
+        <editable>false</editable>
         <field>Invoice__c.Waiver_Status__c</field>
         <readable>true</readable>
     </fieldPermissions>
